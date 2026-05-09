@@ -1,0 +1,298 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Listify</title>  
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        height: 200vh;
+        background-color: #fffbfb;
+        color: #fff;
+    }
+
+    .main {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .sidebar {
+        width: 250px;
+        background-color: #ebe7e7;
+        padding: 20px;
+        height: 82vh; 
+        display: block;
+    }
+
+    .sidebar h2 {
+        color: #2c2222;
+        font-size: 25px;
+    }
+
+    .sidebar ul {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    .sidebar ul li {
+        margin: 10px 0;
+    }
+
+    .sidebar ul li a {
+        color: #3d3939;
+        text-decoration: none;
+        font-size: 25px;
+    }
+
+    .sidebar ul li a:hover {
+        color: #110e0e;
+        text-decoration: solid;
+        
+    }
+
+    .sidebar h3 {
+        color: #2c2222;
+        margin-top: 20px;
+        font-size: 25px;
+    }
+    .sidebar h4{
+        color: #2c2222;
+        font-size: 25px;
+    }
+
+    .main-content {
+        flex-grow: 1;
+        padding: 20px;
+        background-color: #fffbfb;
+    }
+
+    header {
+        background-color: rgb(53, 50, 50);
+        padding: 10px;
+        border-bottom: 1px solid #666; 
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    header h1 {
+        margin: 0;
+    }
+
+    .task-list {
+        margin-top: 20px;
+        color: black;
+    }
+
+    .task {
+        padding: 10px;
+        border-bottom: 1px solid #666;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;  
+    }
+    .task:hover{
+        background-color:#e9e3e3 ;
+    }
+
+   
+
+    nav {
+        background-color: rgb(13, 10, 10);
+        padding: 10px;
+        border-bottom: 1px solid #666; 
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav input {
+        width: 60%;
+        height: 30px;
+        padding: 5px;
+        margin-left: 10px;
+    }
+
+    .hamburger {
+        display: none;
+        font-size: 30px;
+        color: white;
+        cursor: pointer;
+    }
+    .navbar .logo {
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+        .navbar .logo img {
+            width: 40px;
+            height: 50px;
+            margin-right: 8px;
+        }
+
+
+    @media (max-width: 768px) {
+        .sidebar {
+            display: none; 
+            width: 100%;
+            height: auto;
+        }
+
+        .main {
+            flex-direction: column;
+        }
+
+        .main-content {
+            width: 100%;
+        }
+
+        nav input {
+            width: 50%;
+        }
+
+        .task-list input[type="text"] {
+            width: 70%;
+        }
+
+        .task-list button {
+            width: 25%;
+            position: relative;
+            left: 0;
+            top: 0;
+        }
+
+        .hamburger {
+            display: block;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .sidebar {
+            display: none;
+        }
+
+        nav input {
+            width: 80%;
+        }
+
+        .task-list input[type="text"] {
+            width: 100%;
+        }
+
+        .task-list button {
+            width: 100%;
+            margin-top: 10px;
+        }
+    }
+    </style>
+</head>
+<body>
+   
+    <nav>
+        <div class="logo">
+            <a href="index.html"> <img  src="https://th.bing.com/th/id/OIP.KNe2Vo4q21GmBXyoFzX-0AHaGC?w=1024&h=835&rs=1&pid=ImgDetMain" alt="Logo" style="height: 39px;width: 37px;margin-top: 10px;"></a>
+           
+            <h6 style="position: absolute;top: 0%;margin-left: 50px;font-size: larger;margin-top: 17px;font-size: 35px;">LISTIFY</h6>
+        </div>
+        
+        <input type="text" placeholder="Search" style="margin-right: 440px;"> 
+        <div class="hamburger" onclick="toggleSidebar()">
+            &#9776; 
+        </div>
+    </nav>
+    
+    <div class="main">
+        <div class="sidebar" id="sidebar">  
+            <h2>Task Manager</h2>
+            <ul>
+                <li><a href="5thpage.html">📥 Inbox</a></li>
+                
+                
+                <li><a href="upcoming.html">🗓 Upcoming</a></li>
+                <li><a href="today.html">✅ Today</a></li>
+            </ul>
+            <h3>Favorites</h3>
+            <ul>
+                <li><a href="work.html">🔵 Work</a></li>
+            </ul>
+            <h4>Projects</h4>
+            <ul>
+                <li><a href="work.html">🔵 Work</a></li>
+                <li><a href="home.html">🔴 Home</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>WORK</h1>
+            </header>
+
+            <div class="task-list" id="taskList">
+                <div class="task">
+                    <input type="checkbox"> Complete Project Work<a href="javascript:void(0);" class="delete" onclick="deleteTask(this)">Delete</a>
+                </div>
+                <div class="task">
+                    <input type="checkbox"> Attend Meeting<a href="javascript:void(0);" class="delete" onclick="deleteTask(this)">Delete</a>
+                </div>
+                <div class="task">
+                    <input type="checkbox"> Prepare For Exam<a href="javascript:void(0);" class="delete" onclick="deleteTask(this)">Delete</a>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <input type="text" id="taskInput" placeholder="Enter your text here" style="height: 30px;">
+                    <button onclick="addTask()" style="height: 30px;width: 50px;">Add</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            var sidebar = document.getElementById("sidebar");
+            sidebar.style.display = (sidebar.style.display === "block") ? "none" : "block";
+        }
+
+     
+        function addTask() {
+            var taskInput = document.getElementById('taskInput');
+            var taskText = taskInput.value.trim();
+
+            if (taskText !== "") {
+                var taskList = document.getElementById('taskList');
+                var taskDiv = document.createElement('div');
+                taskDiv.classList.add('task');
+                
+                var checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+
+                var taskContent = document.createTextNode(" " + taskText);
+                
+                var deleteLink = document.createElement('a');
+                deleteLink.href = "javascript:void(0);";
+                deleteLink.classList.add('delete');
+                deleteLink.textContent = 'Delete';
+                deleteLink.onclick = function() { deleteTask(deleteLink); };
+
+                taskDiv.appendChild(checkbox);
+                taskDiv.appendChild(taskContent);
+                taskDiv.appendChild(deleteLink);
+
+              
+                taskList.insertBefore(taskDiv, document.querySelector('div[style="margin-top: 30px;"]'));
+
+                taskInput.value = "";  
+            }
+        }
+
+       
+        function deleteTask(link) {
+            var taskDiv = link.closest('.task');
+            taskDiv.remove();
+        }
+    </script>
+</body

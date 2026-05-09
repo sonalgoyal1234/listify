@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listify - Organize and Achieve</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>  
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        body{
+            background-image: url(https://img.freepik.com/free-vector/colorful-gradient-background-wave-white-color_343694-1466.jpg);
+            background-position: center;
+            background-size: cover;
+            height: 250vh; 
+            width: 100%; 
+            overflow-x: hidden;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        
+        .header{
+          background-color: black;
+          padding: 0%;
+          height: 70px;
+          width: 2100px;
+          
+        }
+        header {
+            background: url('header-background.jpg') no-repeat center center/cover;
+            color: white;   
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+            margin-top: 2px;
+        }
+        header h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+        }
+        header p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            color: #fff;
+            background-color: #ff7a59;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .cta-button:hover {
+            background-color: #ff5733;
+        }
+
+        
+        #features {
+            padding: 60px 20px;
+            text-align: center;
+            background: url('features-background.jpg') no-repeat center center/cover;
+            color: #fff;
+        }
+        #features h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+        .feature {
+            display: inline-block;
+            width: 23%;
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 15px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            color: #333;
+        }
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+        .feature img {
+            width: 50px;
+            margin-bottom: 15px;
+        }
+        .feature h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        
+        #testimonials {
+            padding: 60px 20px;
+            background-color: #f9fbfd;
+            text-align: center;
+        }
+        #testimonials h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+        .testimonial {
+            display: inline-block;
+            width: 45%;
+            background: #fff;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            font-style: italic;
+        }
+        .testimonial img {
+            width: 50px;
+            border-radius: 50%;
+            margin-top: 10px;
+        }
+
+        
+        #call-to-action {
+            background: linear-gradient(135deg, #6e726e, #d4dad4);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin: 30px 20px;
+        }
+        #call-to-action h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+       
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        footer nav a {
+            color: #ff7a59;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer nav a:hover {
+            text-decoration: underline;
+        }
+        h1{
+            font-size: 70px;  
+            margin-left: 25px; 
+        }
+        img{
+            height: 400px;
+            width: 900px;
+            position: relative;
+            bottom: 60vh;
+            left: 80vh;
+        }
+        h4{
+            animation: moveText 10s ease-out infinite;
+        }
+        @keyframes moveText {
+        from {
+          transform: translateX(0%);
+        }
+        to {
+        transform: translateX(10%);
+        }
+    }
+    #image {
+      width: 750px; 
+      animation: moveCenter 7s forwards infinite; 
+      position: relative;
+      bottom: 250px;
+      left: 100px;
+    }
+
+    @keyframes moveCenter {
+      from {
+        transform: translateX(0); 
+      }
+      to {
+        transform: translateX(calc(7vw - 60px)); 
+      }
+    }
+    #imagee{
+      width: 750px; 
+      animation: moveCenterr 9s backwards infinite; 
+      position: relative;
+      bottom: 250px;
+      left: 300px;
+      
+    }
+    @keyframes moveCenterr {
+      from {
+        transform: translateX(0); 
+      }
+      to {
+        transform: translateX(calc(-7vw - 75px)); 
+      }
+    }
+      
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2 style="color: white;font-size:40px; display: inline ; ">✅ LISTIFY </h1>
+    </div>
+    <nav>
+        <div style="padding-left: 1300px; font-size: 20px; padding-top: 10px;">
+            <div style="min-width: 50px; min-height: 20px;">
+                <a href="2ndpage.html" style="position: relative; bottom: 82px; color: white;  padding-left: 500px;position: absolute;top: 20px; text-decoration: none;font-size: 20px;" >LOGIN</a>
+                <a href="aboutus.html" style="position: relative; bottom: 82px; color: white; position: relative; right: 140px;position: absolute;top: 20px; text-decoration: none;font-size: 20px;" href="">ABOUT US</a>
+              </div>    
+        </div>
+    </nav>
+
+    <header style="position: absolute;top: 5%; left: 650px;">
+        <h1 ><u>Welcome to Listify</u></h1>
+        <p style="color: black;">Manage tasks, achieve goals, and simplify your day with ease.</p>
+        <a href="4thpage.html" class="cta-button">Get Started for Free</a>
+    </header>
+
+    <div id="four"></div>
+    <h1 style="position: absolute;top: 380px;left: 100px;">Organize <br>your work <br>and life,<br>finally.</h1><br><br><br><br>
+    
+    
+    <img src="https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_2240/https%3A%2F%2Ftodoist.com%2Fstatic%2Fhome-teams%2Fintro%2Fwide%2Fheaderui.en.png" alt="" style="margin-top: 740px;margin-left: 150px;" >   
+</div>
+    <h4 style="font-size: 60px; position: relative; bottom: 420px; left: 390px; color: black;">A Task manager you can trust for life</h4>
+    <div id="five">
+        <img id="image" src="https://www.allbusinesstemplates.com/thumbs/80ad6f02-7562-4b71-aa6b-c49c719e7c73.png " alt="">
+        <img id="imagee" style="margin-left: 200px;" src="https://images.prismic.io/smarttask/d1c1083c-db73-4562-917f-976f739d15ca_SmartTask-List-view.jpg?auto=compress,format " alt="">
+        
+        <h3 style="color: black; font-size: 60px; margin-left: 450px; position: relative; bottom: 50px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-weight: 60;"><i>The secret of getting ahead is getting started</h3>
+        </i></h3>
+
+    <section id="features">
+        <h2 style="color: #333;">Our Features</h2>
+        <div class="feature">
+           
+            <h3>Easy Task Management</h3>
+            <p>Quickly add, organize, and prioritize your to-do list with an intuitive interface.</p>
+        </div>
+        <div class="feature">
+            
+            <h3>Customizable Reminders</h3>
+            <p>Set reminders to help you stay on track and never miss a deadline.</p>
+        </div>
+        <div class="feature">
+            
+            <h3>Team Collaboration</h3>
+            <p>Work seamlessly with team members on shared tasks and projects.</p>
+        </div>
+        <div class="feature">
+           
+            <h3>Track Your Progress</h3>
+            <p>Get insights on your productivity and view your completed tasks.</p>
+        </div>
+    </section>
+
+
+    <section id="testimonials">
+        <h2>What Our Users Say</h2>
+        <div class="testimonial">
+            <p>Listify has revolutionized my productivity. I can't imagine my day without it!"</p>
+            <img src="user1.jpg" alt=".">
+            <p>- Alex J.</p>
+        </div>
+        <div class="testimonial">
+            <p>"Thanks to the collaboration features, our team projects run smoother than ever. Highly recommend!"</p>
+            <img src="user2.jpg" alt="User testimonial photo">
+            <p>- Maria L.</p>
+        </div>
+    </section>
+    <section id="call-to-action">
+        <h2>Take Control of Your Tasks Today</h2>
+        <p>Join thousands of users achieving more with Listify. Start today!</p>
+        <a href="4thpage.html" class="cta-button">Sign Up Now</a>
+    </section>
+    <footer>
+        <p>&copy; 2024 [Listify]. All rights reserved.</p>
+        <nav>
+            <a href="aboutus.html">About Us</a> |

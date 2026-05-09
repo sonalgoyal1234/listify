@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Listify</title>  
+    <style>
+   body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fffbfb;
+    color: #ebe7e7;
+}
+
+.main {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #ebe7e7;
+    padding: 20px;
+    height: 150vh;
+}
+
+.sidebar h2 {
+    color: #fff;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 10px 0;
+}
+
+.sidebar ul li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.sidebar ul li a:hover {
+    color: #000;
+    font-size: 26px;
+    text-decoration: solid;
+}
+
+.sidebar h3, .sidebar h4 {
+    color: #ddd;
+    margin-top: 20px;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #fffbfb;}
+
+
+header {
+    background-color: #353232;
+    padding: 10px;
+    border-bottom: 1px solid #666;
+}
+
+header h1 {
+    margin: 0;
+}
+.task-list{
+    margin-top: 20px;
+    color: black;
+}
+.task{
+    padding: 10px;
+    border-bottom: 1px solid #666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+nav {
+    background-color: #353232;
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+
+
+nav input {
+    width: 70%;
+    padding: 1px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-left: 20px;
+    margin-top: 5%;
+}
+
+.task-list {
+    margin-top: 30px;
+    color: #333;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task input[type="checkbox"] {
+    margin-right: 15px;
+}
+
+.task a {
+    color: blue;
+    margin-left: 10px;
+    text-decoration: none;
+}
+.task:hover{
+    background-color: #f1e1e1;
+}
+.task:hover{background-color: #e9e3e3;}
+
+.task input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: #888;
+    position: relative;
+    
+}
+
+.task-list input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    color: #fff;
+    background-color: #c2c8c3;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #c0c6c2;
+}
+
+button:focus {
+    outline: none;
+}
+p{
+    margin-top: 50px;
+}
+
+.task-list button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    nav input {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .task-list input[type="text"] {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <nav style="background-color: #000; height: 70px;">
+        <div class="logo">
+            <a href="index.html"> <img  src="https://th.bing.com/th/id/OIP.KNe2Vo4q21GmBXyoFzX-0AHaGC?w=1024&h=835&rs=1&pid=ImgDetMain" alt="Logo" style="height: 39px;width: 37px;margin-top: 10px;"></a>
+            <h6 style="position: absolute;top: 0%;margin-left: 50px;font-size: larger;margin-top: 17px;font-size: 35px;color: white;">LISTIFY</h6>
+        </div>
+        <input style="width: 60%; height:35px; margin-left: 310px;position: absolute;bottom: 820px;border-radius: 0%;" type="text" placeholder="search"> 
+    </nav>
+
+    <div class="main">
+        <div class="sidebar">  
+            <h2 style="color: black;">Task Manager</h2>
+            <ul>
+                <li><a style="color: black;" href="5thpage.html">📥 Inbox</a></li>
+                <li><a style="color: black;" href="today.html">✅ Today</a></li>
+                <li><a style="color: black;" href="upcoming.html">🗓 Upcoming</a></li>
+            </ul>
+            <h3 style="color: black;">Favorites</h3>
+            <ul>
+                <li><a style="color: black;" href="work.html">🔵 Work</a></li>
+            </ul>
+            <h4 style="color: black;">Projects</h4>
+            <ul>
+                <li><a style="color: black;" href="work.html">🔵 Work</a></li>
+                <li><a style="color: black;" href="">🔴 Home</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>UPCOMING</h1>
+            </header>
+            <div class="task-list" id="task-list-1">
+                <P id="date-1" contenteditable="true" >24 Nov ‧ Today ‧ Sunday</P><hr>
+                <div class="task">
+                    <input type="checkbox"> Market research<a style="color: blue;" class="delete-task" href="#">Delete</a>
+                </div>
+                <div class="task">
+                    <input type="checkbox"> Product design<a style="color: blue;" class="delete-task" href="#">Delete</a>
+                </div>
+                <div class="task">
+                    <input type="checkbox">Check your passport<a style="color: blue';" class="delete-task" href="#">Delete</a>
+                </div>
+            </div>
+
+            <input type="text" placeholder="Enter your text here" id="new-task-input-1" style="position: relative; top: 30px; height: 20px;">
+            <button id="add-task-btn-1" style="color: black;border: none;padding: 5px 19px;border-radius: 5px;cursor: pointer;height: 28px;position: relative;top: 2.4%;">Add</button><br><br>
+
+            <p style="color: black;"id="date-2" contenteditable="true" >25 Nov ‧ Today ‧ Monday</p><hr>
+            <div class="task-list" id="task-list-2">
+                <div class="task">
+                    <input type="checkbox"> Take a productivity quiz<a style="color: blue';" class="delete-task" href="#">Delete</a>
+                </div>
+            </div>
+            <input type="text" placeholder="Enter your text here" id="new-task-input-2" style="position: relative; top: 30px; height: 20px;">
+            <button id="add-task-btn-2" style="color: black;border: none;padding: 5px 19px;border-radius: 5px;cursor: pointer;height: 28px;position: relative;top: 2.4%;">Add</button><br><br>
+
+            <p style="color: black;"id="date-3" contenteditable="true" >26 Nov ‧ Today ‧ Tuesday</p><hr>
+            <input type="text" placeholder="Enter your text here" id="new-task-input-3" style="position: relative; top: 30px; height: 20px;">
+            <button id="add-task-btn-3" style="color: black;border: none;padding: 5px 19px;border-radius: 5px;cursor: pointer;height: 28px;position: relative;top: 2.4%;">Add</button><br><br>
+        </div>
+    </div>
+
+<script>
+      
+
+
+function addTask(taskListId, inputId) {
+    const taskList = document.getElementById(taskListId);
+    const inputField = document.getElementById(inputId);
+    const taskText = inputField.value.trim();
+
+    if (taskText === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    const taskDiv = document.createElement("div");
+    taskDiv.classList.add("task");
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+
+    const taskLabel = document.createTextNode(taskText);
+
+    const deleteLink = document.createElement("a");
+    deleteLink.href = "#";
+    deleteLink.textContent = "Delete";
+    deleteLink.classList.add("delete-task"); 
+    deleteLink.style.color = "BLUE";
+    deleteLink.style.marginLeft = "10px";
+
+
+    taskDiv.appendChild(checkbox);
+    taskDiv.appendChild(taskLabel);
+    taskDiv.appendChild(deleteLink);
+
+    taskList.appendChild(taskDiv);
+
+
+    inputField.value = "";
+}
+
+
+document.querySelector(".main-content").addEventListener("click", function(event) {
+    if (event.target && event.target.classList.contains("delete-task")) {
+        event.preventDefault();
+        const taskDiv = event.target.closest(".task");
+        taskDiv.remove();
+    }
+});
+
+
+document.getElementById("add-task-btn-1").addEventListener("click", function() {
+    addTask("task-list-1", "new-task-input-1");
+});
+
+document.getElementById("add-task-btn-2").addEventListener("click", function() {
+    addTask("task-list-2", "new-task-input-2");
+});
+
+document.getElementById("add-task-btn-3").addEventListener("click", function() {
+    addTask("task-list-3", "new-task-input-3");
+});
+
+
+document.querySelectorAll("[contenteditable='true']").forEach((editableDate) => {
+    editableDate.addEventListener('blur', function() {
+        
+        console.log("Updated Date:", editableDate.textContent); 
+    });
+
+    editableDate.addEventListener('keydown', function(event) {
+        if (event.key === "Enter") {
+            editableDate.blur(); 
+        }
+    });
+});
+
+    </script>
+</body>
+</html>
